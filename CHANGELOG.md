@@ -3,6 +3,9 @@
 ## Unreleased
 - Updated the README for maintainer @HolyGiraffe, Homebridge 2.0 support,
   configuration requirements, and the single-file scope of version 0.6.0.
+- Fixed `getGlobalValue()` for services on the Default handler: it now returns the
+  cached characteristic value. It used `Characteristic.getValue()`, which returned
+  `undefined` on Homebridge 1.x and throws on Homebridge 2.x.
 
 ## 0.6.0 - 2026-10-27
 
